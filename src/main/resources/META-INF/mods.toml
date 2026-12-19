@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All rights reserved"
+logoFile = "logo.png"
+
+[[mods]]
+modId = "challengemod"
+version = "3.0.0"
+displayName = "Challenge Mod"
+authors = "Converted from Challenge Mod Bedrock V3"
+description = '''
+Challenge Mod Bedrock V3 (versi Java) - 120 tantangan acak + sistem Chairman. Gagal = mati.
+'''
+
+[[dependencies.challengemod]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.challengemod]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
